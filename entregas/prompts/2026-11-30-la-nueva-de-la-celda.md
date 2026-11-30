@@ -1,9 +1,9 @@
-# Prompt · ¡LA NUEVA DE LA CELDA!
+# Prompt APROBADO · ¡LA NUEVA DE LA CELDA!
 
 - **Base:** guion (rama `agente/guionista`) + ganchos (rama `agente/gancho`) + `contexto/receta-y-estilo.md`.
 - **Clips:** 1 solo clip de 30 s (Seedance 2.5, 720p, 9:16).
 - **Costo estimado:** ~210 créditos (el plan ilimitado venció el 26 de noviembre). El Productor confirma el costo exacto.
-- **Estado:** BORRADOR, esperando aprobación de Diana.
+- **Estado:** APROBADO por Diana el 2026-11-30 (prompt y costo ~210 créditos).
 
 ---
 
