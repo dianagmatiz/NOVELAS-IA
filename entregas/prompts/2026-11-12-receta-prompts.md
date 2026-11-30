@@ -5,7 +5,7 @@ Solo la estructura: los prompts de ejemplo de Diana son privados y no van aquí.
 
 ## Decisiones de Diana
 - Resolución **720p** siempre (no 4K).
-- Gancho final **sin** «dale me gusta»: termina en «La continuación está en el primer comentario.»
+- Gancho final: **solo la pregunta o frase de intriga de la trama**. No menciona el primer comentario ni manda a ningún comentario (regla de Diana, 2026-11-30). Sin «dale me gusta», «comenta» ni «comparte».
 - **Marcas reales permitidas** (motos, ropa, objetos): ayudan a que el público conecte con la novela.
 
 ## Estilo visual (aprobado por Diana, a partir de sus videos)
@@ -53,7 +53,7 @@ No mostrar cómo se resuelve el conflicto. Sin pantalla negra ni efectos de tran
 [Protagonista] mira directamente a cámara por primera vez. [Antagonista] sigue detrás, sin hablar.
 
 [PROTAGONISTA]:
-—¿Quieres ver cómo hice pagar a [quién] que [qué hizo]? La continuación está en el primer comentario.
+—¿Quieres ver cómo hice pagar a [quién] que [qué hizo]?
 
 **DIRECCIÓN ESPECIAL**
 Mostrar continuamente: [acciones y objetos clave].
