@@ -17,8 +17,9 @@ El Tolo le tira la charola a Emilio («¡Aquí se pide permiso, nuevo!»). Hace 
 ¡Vine por ti! Me dejé encerrar para encontrarlo… y ahora lo tengo enfrente 😤 #novela #drama #carcel #venganza #historiasdeamor
 
 ## Texto del reel (borrador)
+(Regla nueva de Diana: el texto del reel ya no menciona el primer comentario. El video de esta tanda aún dice la frase vieja, hecho antes de la regla.)
 Me dejé encerrar para llegar hasta él. 😤
-¿Quieres ver cómo hice pagar al hombre por el que me dejé encerrar? La continuación está en el primer comentario.
+¿Quieres ver cómo hice pagar al hombre por el que me dejé encerrar?
 
 ## Hashtags (5)
 #novela #drama #carcel #venganza #historiasdeamor

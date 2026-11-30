@@ -17,8 +17,9 @@ Rosa le tira una cubeta de agua jabonosa a Doña Isabel («¡Bienvenida, patrona
 ¡La nueva de la celda! Mi patrona entró a la misma cárcel donde me mandó… 😏 #novela #drama #carcel #justicia #historiasdeamor
 
 ## Texto del reel (borrador)
+(Regla nueva de Diana: el texto del reel ya no menciona el primer comentario. El video de esta tanda aún dice la frase vieja, hecho antes de la regla.)
 Mi patrona llegó a la cárcel donde me mandó a mí. 😏
-¿Quieres ver cómo hice pagar a la patrona que me mandó a la cárcel? La continuación está en el primer comentario.
+¿Quieres ver cómo hice pagar a la patrona que me mandó a la cárcel?
 
 ## Hashtags (5)
 #novela #drama #carcel #justicia #historiasdeamor
