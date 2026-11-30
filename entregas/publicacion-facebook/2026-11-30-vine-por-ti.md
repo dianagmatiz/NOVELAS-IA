@@ -11,7 +11,7 @@ Video: 30,0 s, 9:16, 720p, sin texto, sin efectos de sonido ni música.
 - Final: primerísimo plano de Emilio, serio, que mira a cámara y habla (gancho).
 
 ## Trama (según Gancho/Guionista)
-El Tolo le tira la charola a Emilio («¡Aquí se pide permiso, nuevo!»). Emilio entró a propósito a la cárcel por un hombre (el de la foto).
+El Tolo le tira la charola a Emilio («¡Aquí se pide permiso, nuevo!»). Hace diez años su papá salió a trabajar y no volvió; el culpable está en esa cárcel, y Emilio se dejó encerrar para cobrarle (el de la foto es su papá).
 
 ## Título largo (para copiar)
 ¡Vine por ti! Me dejé encerrar para encontrarlo… y ahora lo tengo enfrente 😤 #novela #drama #carcel #venganza #historiasdeamor
@@ -25,7 +25,11 @@ Me dejé encerrar para llegar hasta él. 😤
 
 ## Primer comentario (REGLA NUEVA DE DIANA)
 SIN enlace y SIN promoción. Solo un pedazo de la historia que enganche, estilo película.
-Texto: [POR DEFINIR — lo escribe el Guionista; ya se lo pedí]
+Texto (del Guionista, BORRADOR que Diana aprueba al publicar):
+> Hace diez años, mi papá salió a trabajar y nunca volvió a casa.
+> Nadie quiso buscar al culpable. Yo sí. Tardé años en encontrar su nombre… y su nombre estaba aquí, detrás de estas rejas.
+> Por eso hice lo que hice para entrar. No vine a pagar una condena.
+> Vine a cobrar una.
 
 ## Aviso sobre el gancho final
 La frase del video («…La continuación está en el primer comentario.») sigue mandando al primer comentario. Como ahora el comentario no lleva enlace, la frase igual funciona porque el comentario sí tiene un pedazo de la historia. Diana decide si quiere cambiarla.
