@@ -24,7 +24,11 @@ Mi hermano me metió aquí… y ahora él tiene las llaves. 😠
 #novela #drama #carcel #hermanos #historiasdeamor
 
 ## Primer comentario (SIN enlace y SIN promoción; solo un pedazo de la historia)
-Texto: [POR DEFINIR — lo escribe el Guionista; ya se lo pedí]
+Texto (del Guionista, BORRADOR que Diana aprueba al publicar):
+> Esa noche mi hermano llegó a la casa con las manos temblando y una mochila llena de dinero.
+> Al otro día la policía tocó la puerta… y él me señaló a mí. Mamá le creyó. Yo me callé para no romperle el corazón.
+> Tres años después, la reja de mi celda se abrió y ahí estaba él, con uniforme y con las llaves.
+> Lo que él no sabe es que guardé algo de esa noche.
 
 ## Portada
 Recomendada (pedida por el Editor): la cara del preso (~2,2 s).
