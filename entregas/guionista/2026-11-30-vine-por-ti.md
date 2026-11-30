@@ -1,11 +1,11 @@
-# ¡VINE POR TI! — Guion BORRADOR
+# ¡VINE POR TI! — Guion APROBADO
 
 - **Formato:** 1 video de 30 s, un solo clip · 9:16 vertical · 720p · Seedance 2.5 · estilo película
 - **Sin** subtítulos, texto en pantalla, música ni narrador. Sin armas ni sangre. Sin burlas al cuerpo. No se muestra el desenlace.
 - **Diálogos:** palabras fáciles, frases cortas y comunes.
 - **Primer comentario:** solo un pedazo de la historia, sin enlace ni promoción.
 - **Página / marca:** POR DEFINIR
-- **Estado:** BORRADOR, pendiente de aprobación de Diana. No se pasa a Gancho hasta que el Coordinador confirme.
+- **Estado:** APROBADO por Diana el 2026-11-30. Pasa a Gancho.
 - **Género:** cárcel / venganza
 
 ---
