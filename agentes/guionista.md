@@ -14,5 +14,6 @@
 - Géneros que más atraen: venganza, traición, secretos, romance prohibido, misterio. Nada de personajes o novelas conocidas.
 - Contenido apto para Facebook (sin violencia explícita ni contenido sexual).
 - Palabras **fáciles para la IA** (pedido de Diana, 2026-11-17): frases cortas, palabras comunes y fáciles de pronunciar, sin términos raros ni regionalismos difíciles.
+- **Final sin mandar al comentario** (regla de Diana, 2026-11-30): el guion NO dice «la continuación está en el primer comentario» ni «mira el primer comentario». Termina con una pregunta o frase de intriga basada en la trama. No se cambian los videos ya hechos.
 
 **Cómo entrega:** `entregas/guionista/AAAA-MM-DD-titulo.md`, mostrado en el chat para que Diana lo apruebe.
