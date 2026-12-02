@@ -1,11 +1,11 @@
-# ¡LA LAVANDERÍA! — Guion BORRADOR (acción avanzada)
+# ¡LA LAVANDERÍA! — Guion APROBADO (acción avanzada)
 
 - **Formato:** 1 video de 30 s, un solo clip · 9:16 vertical · 720p · Seedance 2.5 · **estilo película de acción**
 - **Sin** subtítulos, texto en pantalla, música ni narrador. **Sin armas ni sangre.** Sin golpes en la cara que se vean conectar. Sin burlas al cuerpo. No se muestra el desenlace.
 - **Diálogos:** pocos, con palabras fáciles y frases cortas. Una sola persona habla a la vez.
 - **Final:** frase de intriga de la trama, **sin mencionar ningún comentario**.
 - **Página / marca:** POR DEFINIR
-- **Estado:** BORRADOR, pendiente del visto bueno de Diana. No se pasa a Gancho hasta que el Coordinador confirme.
+- **Estado:** APROBADO por Diana (aviso del Coordinador, 2026-12-02). Pasa a Gancho.
 - **Nicho:** presos · **Género:** cárcel / persecución / traición
 
 ---
